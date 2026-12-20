@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIRST PRESENTATION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>TECH<span>WORLD</span></h2>
+        <p>MY FIRST WEB DEVELOPMENT PRESENTATION</p>
+    </header>
+    <main class="presentation">
+ <!-- Slide 1 -->
+        <section class="slide active">
+            <p class="subtitle">WELCOME TO MY FIRST PRESENTATION</p>
+            <h1>WEB <span>DEVELOPMENT</span></h1>
+            <p class="description">
+                Learn the technologies behind modern websites
+                and web applications.
+            </p>
+            <h3>HTML | CSS | JavaScript | React | Node.js | TypeScript</h3>
+        </section>
+
+        <!-- Slide 2 -->
+        <section class="slide">
+            <p class="subtitle">01 / WEB STRUCTURE</p>
+            <h1>HTML</h1>
+            <h2>HyperText Markup Language</h2>
+            <ul>
+                <li>HTML creates the structure of a website.</li>
+                <li>It uses tags and elements.</li>
+                <li>It adds headings, paragraphs and images.</li>
+                <li>It creates links, lists and forms.</li>
+                <li>It is the foundation of web pages.</li>
+            </ul>
+            <pre><code>&lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;p&gt;Welcome to my website&lt;/p&gt;</code></pre>
+        </section>
+
+        <!-- Slide 3 -->
+        <section class="slide">
+            <p class="subtitle">02 / WEB DESIGN</p>
+            <h1>CSS</h1>
+            <h2>Cascading Style Sheets</h2>
+            <ul>
+                <li>CSS is used to style HTML elements.</li>
+                <li>It adds colors, fonts and backgrounds.</li>
+                <li>It controls spacing and layouts.</li>
+                <li>It makes websites responsive.</li>
+                <li>It creates animations and hover effects.</li>
+            </ul>
+            <pre><code>h1 {
+    color: gold;
+    font-size: 40px;
+}</code></pre>
+        </section>
+
+        <!-- Slide 4 -->
+        <section class="slide">
+            <p class="subtitle">03 / WEB INTERACTIVITY</p>
+            <h1>JavaScript</h1>
+            <h2>Programming Language</h2>
+            <ul>
+                <li>JavaScript makes websites interactive.</li>
+                <li>It handles user actions and events.</li>
+                <li>It performs calculations and operations.</li>
+                <li>It can change HTML and CSS using DOM.</li>
+                <li>It supports dynamic web applications.</li>
+            </ul>
+            <pre><code>let name = "Student";
+console.log("Hello " + name);</code></pre>
+        </section>
+
+        <!-- Slide 5 -->
+        <section class="slide">
+            <p class="subtitle">04 / USER INTERFACES</p>
+            <h1>React.js</h1>
+            <h2>JavaScript Library</h2>
+            <ul>
+                <li>React is a JavaScript library.</li>
+                <li>It is used to build user interfaces.</li>
+                <li>It uses reusable components.</li>
+                <li>It uses JSX to write UI elements.</li>
+                <li>It provides Hooks like useState and useEffect.</li>
+            </ul>
+            <pre><code>function Welcome() {
+    return &lt;h1&gt;Hello React!&lt;/h1&gt;;
+}</code></pre>
+        </section>
+
+        <!-- Slide 6 -->
+        <section class="slide">
+            <p class="subtitle">05 / BACKEND DEVELOPMENT</p>
+            <h1>Node.js</h1>
+            <h2>JavaScript Runtime Environment</h2>
+            <ul>
+                <li>Node.js runs JavaScript outside the browser.</li>
+                <li>It is commonly used for backend development.</li>
+                <li>It helps create servers and APIs.</li>
+                <li>NPM manages JavaScript packages.</li>
+                <li>It supports modules and file operations.</li>
+            </ul>
+            <pre><code>console.log("Hello from Node.js!");</code></pre>
+        </section>
+
+        <!-- Slide 7 -->
+        <section class="slide">
+            <p class="subtitle">06 / TYPED JAVASCRIPT</p>
+            <h1>TypeScript</h1>
+            <h2>JavaScript With Types</h2>
+            <ul>
+                <li>TypeScript is based on JavaScript.</li>
+                <li>It adds static typing.</li>
+                <li>It helps detect errors during development.</li>
+                <li>It improves code readability.</li>
+                <li>It compiles into JavaScript.</li>
+            </ul>
+            <pre><code>let studentName: string = "Ali";
+let age: number = 20;</code></pre>
+        </section>
+
+        <!-- Slide 8 -->
+        <section class="slide">
+            <p class="subtitle">07 / PROGRAMMING FUNDAMENTALS</p>
+            <h1>BASIC CONCEPTS</h1>
+            <h2>Programming Fundamentals</h2>
+            <ul>
+                <li>Variables store information.</li>
+                <li>Data types define the kind of data.</li>
+                <li>Operators perform operations.</li>
+                <li>Conditions make decisions.</li>
+                <li>Loops repeat instructions.</li>
+                <li>Functions organize reusable code.</li>
+                <li>Arrays and objects store data.</li>
+            </ul>
+            <pre><code>let number = 10;
+
+if (number > 5) {
+    console.log("Greater than 5");
+}</code></pre>
+        </section>
+
+        <!-- Slide 9 -->
+        <section class="slide">
+            <p class="subtitle">08 / TECHNOLOGY COMPARISON</p>
+            <h1>KEY DIFFERENCES</h1>
+
+            <div class="comparison">
+                <p><strong>HTML:</strong> Website Structure</p>
+                <p><strong>CSS:</strong> Website Styling</p>
+                <p><strong>JavaScript:</strong> Interactivity</p>
+                <p><strong>React.js:</strong> User Interfaces</p>
+                <p><strong>Node.js:</strong> Backend Development</p>
+                <p><strong>TypeScript:</strong> Typed JavaScript</p>
+            </div>
+        </section>
+
+        <!-- Slide 10 -->
+       
+        
+<!-- Slide 9: Variables -->
+<section class="slide">
+    <p class="subtitle">09/ JAVASCRIPT FUNDAMENTALS</p>
+    <h1>VARIABLES</h1>
+    <h2>Storing Information</h2>
+    <ul>
+        <li>Variables store data in a program.</li>
+        <li>JavaScript has three ways to declare variables.</li>
+        <li>let is used for values that can change.</li>
+        <li>const is used for values that cannot be reassigned.</li>
+        <li>var is the older way to declare variables.</li>
+    </ul>
+    <pre><code>let name = "Ali";
+const age = 20;
+var city = "Lahore";
+
+console.log(name);</code></pre>
+</section>
+
+<!-- Slide 10: Data Types -->
+<section class="slide">
+    <p class="subtitle">10 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>DATA TYPES</h1>
+    <h2>Types of Data</h2>
+    <ul>
+        <li>String: Stores text.</li>
+        <li>Number: Stores numeric values.</li>
+        <li>Boolean: Stores true or false.</li>
+        <li>Undefined: A variable without an assigned value.</li>
+        <li>Null: Represents an intentional empty value.</li>
+        <li>Object: Stores data in key-value pairs.</li>
+    </ul>
+    <pre><code>let name = "Sara";
+let age = 18;
+let isStudent = true;
+let result = null;</code></pre>
+</section>
+
+<!-- Slide 11: Operators -->
+<section class="slide">
+    <p class="subtitle">11 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>OPERATORS</h1>
+    <h2>Performing Operations</h2>
+    <ul>
+        <li>Arithmetic: +, -, *, /, %</li>
+        <li>Assignment: =, +=, -=</li>
+        <li>Comparison: ==, ===, !=, &gt;, &lt;</li>
+        <li>Logical: &&, ||, !</li>
+        <li>Operators perform calculations and comparisons.</li>
+    </ul>
+    <pre><code>let a = 10;
+let b = 5;
+
+console.log(a + b);
+console.log(a > b);
+console.log(a === b);</code></pre>
+</section>
+
+<!-- Slide 12: Conditions -->
+<section class="slide">
+    <p class="subtitle">12 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>IF ELSE</h1>
+    <h2>Conditional Statements</h2>
+    <ul>
+        <li>Conditions help a program make decisions.</li>
+        <li>if runs code when a condition is true.</li>
+        <li>else runs when the condition is false.</li>
+        <li>else if checks additional conditions.</li>
+        <li>switch is another way to handle multiple cases.</li>
+    </ul>
+    <pre><code>let age = 18;
+
+if (age >= 18) {
+    console.log("Adult");
+} else {
+    console.log("Under 18");
+}</code></pre>
+</section>
+
+<!-- Slide 13: Loops -->
+<section class="slide">
+    <p class="subtitle">13/ JAVASCRIPT FUNDAMENTALS</p>
+    <h1>LOOPS</h1>
+    <h2>Repeating Instructions</h2>
+    <ul>
+        <li>Loops repeat a block of code.</li>
+        <li>For loop repeats code a specific number of times.</li>
+        <li>While loop runs while a condition is true.</li>
+        <li>Do-while runs at least once before checking the condition.</li>
+        <li>Loops reduce repeated code.</li>
+    </ul>
+    <pre><code>for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}</code></pre>
+</section>
+
+<!-- Slide 14: Nested Loops -->
+<section class="slide">
+    <p class="subtitle">14 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>NESTED LOOPS</h1>
+    <h2>Loop Inside Another Loop</h2>
+    <ul>
+        <li>A nested loop is a loop inside another loop.</li>
+        <li>The inner loop runs for every outer loop iteration.</li>
+        <li>It is useful for patterns and tables.</li>
+        <li>It can work with rows and columns.</li>
+    </ul>
+    <pre><code>for (let i = 1; i <= 3; i++) {
+    for (let j = 1; j <= 2; j++) {
+        console.log(i, j);
+    }
+}</code></pre>
+</section>
+
+<!-- Slide 15: Arrays -->
+<section class="slide">
+    <p class="subtitle">15 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>ARRAYS</h1>
+    <h2>Storing Multiple Values</h2>
+    <ul>
+        <li>An array stores multiple values in one variable.</li>
+        <li>Arrays use square brackets [ ].</li>
+        <li>Array indexes start from zero.</li>
+        <li>Arrays can store different types of values.</li>
+        <li>We can access elements using their index.</li>
+    </ul>
+    <pre><code>let fruits = [
+    "Apple",
+    "Mango",
+    "Banana"
+];
+
+console.log(fruits[0]);</code></pre>
+</section>
+
+<!-- Slide 16: Array Methods -->
+<section class="slide">
+    <p class="subtitle">16 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>ARRAY METHODS</h1>
+    <h2>Working With Arrays</h2>
+    <ul>
+        <li>push(): Adds an element at the end.</li>
+        <li>pop(): Removes the last element.</li>
+        <li>shift(): Removes the first element.</li>
+        <li>unshift(): Adds an element at the beginning.</li>
+        <li>map(): Creates a new array from elements.</li>
+        <li>filter(): Selects elements that match a condition.</li>
+    </ul>
+    <pre><code>let numbers = [1, 2, 3];
+
+numbers.push(4);
+numbers.pop();
+
+console.log(numbers);</code></pre>
+</section>
+
+<!-- Slide 17: Objects -->
+<section class="slide">
+    <p class="subtitle">17 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>OBJECTS</h1>
+    <h2>Key-Value Pairs</h2>
+    <ul>
+        <li>Objects store related information.</li>
+        <li>They use curly brackets { }.</li>
+        <li>Data is stored as key-value pairs.</li>
+        <li>Properties can be accessed using dot notation.</li>
+        <li>Objects can contain methods.</li>
+    </ul>
+    <pre><code>let student = {
+    name: "Ali",
+    age: 18,
+    course: "Web Development"
+};
+
+console.log(student.name);</code></pre>
+</section>
+
+<!-- Slide 18: Functions -->
+<section class="slide">
+    <p class="subtitle">18 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>FUNCTIONS</h1>
+    <h2>Reusable Blocks of Code</h2>
+    <ul>
+        <li>Functions perform specific tasks.</li>
+        <li>They help reuse code.</li>
+        <li>Parameters receive values.</li>
+        <li>Arguments are the actual values passed.</li>
+        <li>return sends a result back.</li>
+    </ul>
+    <pre><code>function add(a, b) {
+    return a + b;
+}
+
+console.log(add(5, 3));</code></pre>
+</section>
+
+<!-- Slide 19: Arrow Functions and Callbacks -->
+<section class="slide">
+    <p class="subtitle">19 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>ARROW FUNCTIONS</h1>
+    <h2>Modern JavaScript Functions</h2>
+    <ul>
+        <li>Arrow functions provide shorter syntax.</li>
+        <li>They use the =&gt; symbol.</li>
+        <li>A callback is a function passed to another function.</li>
+        <li>Callbacks can run after another task.</li>
+    </ul>
+    <pre><code>const add = (a, b) => {
+    return a + b;
+};
+
+function greet(callback) {
+    callback();
+}
+
+greet(() => console.log("Hello!"));</code></pre>
+</section>
+
+<!-- Slide 20: Promises and Async -->
+<section class="slide">
+    <p class="subtitle">20 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>ASYNC JAVASCRIPT</h1>
+    <h2>Promises & Async/Await</h2>
+    <ul>
+        <li>Asynchronous code can work without blocking other tasks.</li>
+        <li>A Promise represents a future result.</li>
+        <li>Promises can be pending, fulfilled or rejected.</li>
+        <li>.then() handles a successful result.</li>
+        <li>.catch() handles errors.</li>
+        <li>async and await make asynchronous code easier to read.</li>
+    </ul>
+    <pre><code>async function getData() {
+    let result = await Promise.resolve("Success");
+    console.log(result);
+}
+
+getData();</code></pre>
+</section>
+
+<!-- Slide 21: DOM and Events -->
+<section class="slide">
+    <p class="subtitle">21 / JAVASCRIPT FUNDAMENTALS</p>
+    <h1>DOM & EVENTS</h1>
+    <h2>Making Websites Interactive</h2>
+    <ul>
+        <li>DOM stands for Document Object Model.</li>
+        <li>It represents HTML as a tree of elements.</li>
+        <li>JavaScript can select and change HTML elements.</li>
+        <li>Events detect user actions.</li>
+        <li>addEventListener() handles events.</li>
+    </ul>
+    <pre><code>let button = document.querySelector("button");
+
+button.addEventListener("click", function() {
+    alert("Button Clicked!");
+});</code></pre>
+</section>
+
+<!-- Slide 22: React Introduction -->
+<section class="slide">
+    <p class="subtitle">22 / REACT DEVELOPMENT</p>
+    <h1>REACT.JS</h1>
+    <h2>JavaScript Library</h2>
+    <ul>
+        <li>React is a JavaScript library developed by Meta.</li>
+        <li>It is used to build user interfaces.</li>
+        <li>It helps create Single Page Applications.</li>
+        <li>It uses reusable components.</li>
+        <li>It uses Virtual DOM to update the interface efficiently.</li>
+    </ul>
+    <pre><code>import React from "react";
+
+function App() {
+    return &lt;h1&gt;Hello React!&lt;/h1&gt;;
+}</code></pre>
+</section>
+
+<!-- Slide 23: Components and JSX -->
+<section class="slide">
+    <p class="subtitle">23 / REACT DEVELOPMENT</p>
+    <h1>COMPONENTS & JSX</h1>
+    <h2>Building User Interfaces</h2>
+    <ul>
+        <li>Components are reusable parts of a user interface.</li>
+        <li>Each component can have its own functionality.</li>
+        <li>JSX stands for JavaScript XML.</li>
+        <li>JSX allows HTML-like syntax inside JavaScript.</li>
+        <li>Components help organize large applications.</li>
+    </ul>
+    <pre><code>function Welcome() {
+    return &lt;h1&gt;Welcome Student!&lt;/h1&gt;;
+}
+
+export default Welcome;</code></pre>
+</section>
+
+<!-- Slide 24: Props and State -->
+<section class="slide">
+    <p class="subtitle">24 / REACT DEVELOPMENT</p>
+    <h1>PROPS & STATE</h1>
+    <h2>Managing Component Data</h2>
+    <ul>
+        <li>Props pass data from one component to another.</li>
+        <li>Props are read-only.</li>
+        <li>State stores data that can change.</li>
+        <li>When state changes, React updates the interface.</li>
+        <li>useState is used to manage state.</li>
+    </ul>
+    <pre><code>import { useState } from "react";
+
+function Counter() {
+    const [count, setCount] = useState(0);
+
+    return (
+        &lt;button onClick={() => setCount(count + 1)}&gt;
+            {count}
+        &lt;/button&gt;
+    );
+}</code></pre>
+</section>
+
+<!-- Slide 25: React Hooks -->
+<section class="slide">
+    <p class="subtitle">25 / REACT DEVELOPMENT</p>
+    <h1>REACT HOOKS</h1>
+    <h2>Special React Functions</h2>
+    <ul>
+        <li>Hooks let functional components use React features.</li>
+        <li>useState manages component state.</li>
+        <li>useEffect handles side effects.</li>
+        <li>Hooks must be called at the top level of components or custom Hooks.</li>
+        <li>Hooks make components easier to manage.</li>
+    </ul>
+    <pre><code>import { useEffect } from "react";
+
+useEffect(() => {
+    console.log("Component loaded");
+}, []);</code></pre>
+</section>
+
+<!-- Slide 26: Node.js Introduction -->
+<section class="slide">
+    <p class="subtitle">26 / BACKEND DEVELOPMENT</p>
+    <h1>NODE.JS</h1>
+    <h2>JavaScript Runtime Environment</h2>
+    <ul>
+        <li>Node.js runs JavaScript outside the browser.</li>
+        <li>It is built on the V8 JavaScript engine.</li>
+        <li>It is used for backend development.</li>
+        <li>It can create servers and APIs.</li>
+        <li>It supports asynchronous operations.</li>
+    </ul>
+    <pre><code>console.log("Hello from Node.js");
+
+console.log("Backend Development");</code></pre>
+</section>
+
+<!-- Slide 27: NPM and Modules -->
+<section class="slide">
+    <p class="subtitle">27 / NODE.JS FUNDAMENTALS</p>
+    <h1>NPM & MODULES</h1>
+    <h2>Managing Packages</h2>
+    <ul>
+        <li>NPM stands for Node Package Manager.</li>
+        <li>It installs and manages packages.</li>
+        <li>Modules help organize reusable code.</li>
+        <li>require() imports modules in CommonJS.</li>
+        <li>package.json stores project information and dependencies.</li>
+        <li>node_modules contains installed packages.</li>
+    </ul>
+    <pre><code>npm init -y
+
+npm install chalk readline-sync</code></pre>
+</section>
+
+<!-- Slide 28: Node.js Packages -->
+<section class="slide">
+    <p class="subtitle">28 / NODE.JS FUNDAMENTALS</p>
+    <h1>NPM PACKAGES</h1>
+    <h2>readline-sync & chalk</h2>
+    <ul>
+        <li>readline-sync takes input from the user in the terminal.</li>
+        <li>chalk adds colors to terminal output.</li>
+        <li>Packages provide ready-made functionality.</li>
+        <li>They make development easier and faster.</li>
+    </ul>
+    <pre><code>const readline = require("readline-sync");
+const chalk = require("chalk");
+
+let name = readline.question("Enter name: ");
+
+console.log(chalk.green("Hello " + name));</code></pre>
+</section>
+
+<!-- Slide 29: TypeScript Introduction -->
+<section class="slide">
+    <p class="subtitle">29 / TYPESCRIPT DEVELOPMENT</p>
+    <h1>TYPESCRIPT</h1>
+    <h2>JavaScript With Static Types</h2>
+    <ul>
+        <li>TypeScript is a programming language developed by Microsoft.</li>
+        <li>It builds on JavaScript.</li>
+        <li>It adds static typing.</li>
+        <li>It helps identify type-related errors during development.</li>
+        <li>TypeScript code is compiled into JavaScript.</li>
+    </ul>
+    <pre><code>let studentName: string = "Ali";
+let age: number = 18;
+let isStudent: boolean = true;</code></pre>
+</section>
+
+<!-- Slide 30: TypeScript Types -->
+<section class="slide">
+    <p class="subtitle">30 / TYPESCRIPT DEVELOPMENT</p>
+    <h1>TYPES & INTERFACES</h1>
+    <h2>Defining Data Structures</h2>
+    <ul>
+        <li>Type annotations define the type of a value.</li>
+        <li>Type inference allows TypeScript to detect types automatically.</li>
+        <li>Interfaces describe the structure of objects.</li>
+        <li>Union types allow more than one possible type.</li>
+        <li>TypeScript supports typed functions and arrays.</li>
+    </ul>
+    <pre><code>interface Student {
+    name: string;
+    age: number;
+}
+
+let student: Student = {
+    name: "Ali",
+    age: 18
+};</code></pre>
+</section>
+
+<!-- Slide 31: Errors and Debugging -->
+<section class="slide">
+    <p class="subtitle">31 / PROGRAMMING FUNDAMENTALS</p>
+    <h1>ERRORS & DEBUGGING</h1>
+    <h2>Finding and Fixing Problems</h2>
+    <ul>
+        <li>Syntax errors happen when code rules are incorrect.</li>
+        <li>Runtime errors happen while a program is running.</li>
+        <li>Logical errors produce incorrect results.</li>
+        <li>Debugging means finding and fixing errors.</li>
+        <li>Console tools help developers understand problems.</li>
+    </ul>
+    <pre><code>let number = 10;
+
+console.log(number);
+
+// Check errors in the browser console</code></pre>
+</section>
+
+<!-- Slide 32: Basic Programming -->
+<section class="slide">
+    <p class="subtitle">32 / PROGRAMMING FUNDAMENTALS</p>
+    <h1>PROGRAMMING BASICS</h1>
+    <h2>Important Fundamentals</h2>
+    <ul>
+        <li>Algorithm: Steps to solve a problem.</li>
+        <li>Syntax: Rules for writing code.</li>
+        <li>Input: Data given to a program.</li>
+        <li>Output: Result produced by a program.</li>
+        <li>Logic: Instructions used to solve problems.</li>
+        <li>Debugging: Finding and fixing errors.</li>
+    </ul>
+    <pre><code>let number = 10;
+let result = number * 2;
+
+console.log(result);</code></pre>
+</section>
+<section class="slide">
+            <p class="subtitle">THE END</p>
+            <h1>THANK <span>YOU!</span></h1>
+            <p class="description">
+                Every great website starts with learning
+                the right technologies.
+            </p>
+            <h3>Keep Learning • Keep Building • Keep Growing</h3>
+        </section>
+    </main>
+
+    <footer>
+        <button id="prevBtn">← Previous</button>
+        <p id="slideNumber">1 / 10</p>
+        <button id="nextBtn">Next →</button>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
